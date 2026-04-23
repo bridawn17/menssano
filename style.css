@@ -1,0 +1,106 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* HEADER */
+.header {
+  height: 150px;
+  background-color: #4ea0ff;
+  background-image: url("assets-menssano/pattern.png");
+  background-repeat: repeat;
+  background-size: 300px;
+  position: relative;
+}
+
+.logo {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  height: 55px;
+}
+
+/* CONTENUTO */
+.container {
+  width: 80%;
+  margin-left: 10px;
+}
+
+/* TITOLO */
+h1 {
+  font-size: 32px;
+  margin-bottom: 5px;
+}
+
+/* META */
+.meta {
+  color: #808080;
+  font-size: 14px;
+}
+
+.author {
+  color: #20a9e5;
+}
+
+/* IMMAGINI */
+.img-box img {
+  height: 300px;
+}
+
+/* DIDASCALIA */
+.caption {
+  font-size: 12px;
+  color: grey;
+}
+
+/* EVIDENZIAZIONE */
+mark {
+  background-color: yellow;
+}
+
+/* TABELLA */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th {
+  background-color: #20a9e5;
+  color: white;
+  text-align: left;
+}
+
+td, th {
+  padding: 10px;
+}
+
+.row-blue {
+  background-color: #b1e5f2;
+}
+
+/* INTERESSI */
+.interest {
+  color: grey;
+  margin-top: 30px;
+}
+
+/* CARD */
+.card {
+  width: 250px;
+  height: 150px;
+  color: white;
+  font-weight: bold;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.monitor {
+  background-image: url("assets-menssano/monitor.jpg");
+  background-size: cover;
+}
+
+.graph {
+  background-image: url("assets-menssano/graph.jpg");
+  background-size: cover;
+}
